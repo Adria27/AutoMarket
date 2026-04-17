@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>AutoMarket RD</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- LOGIN -->
+    <div id="login" class="login-container">
+        <h2> Iniciar Sesión</h2>
+        <input type="text" id="usuario" placeholder="Usuario">
+        <input type="password" id="password" placeholder="Contraseña">
+        <button onclick="login()">Entrar</button>
+        <p id="errorLogin"></p>
+    </div>
+
+    <!-- APP -->
+    <div id="app" style="display:none;">
+        <h1> AutoMarket RD</h1>
+
+        <div class="formulario">
+            <input type="text" id="marca" placeholder="Marca">
+            <input type="text" id="modelo" placeholder="Modelo">
+            <input type="number" id="precio" placeholder="Precio">
+            <button onclick="agregarVehiculo()">Agregar Vehículo</button>
+        </div>
+
+        <div id="listaVehiculos" class="lista"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
